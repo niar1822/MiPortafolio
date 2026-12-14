@@ -3,6 +3,7 @@ import {
   FaNodeJs,
   FaGitAlt,
   FaGithub,
+  FaDocker,
   FaBootstrap,
 } from "react-icons/fa";
 
@@ -173,6 +174,13 @@ export default function Skills() {
                 >
                   <FaGitAlt />
                   <p>Git</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <FaDocker />
+                  <p>Docker</p>
                 </motion.div>
               </div>
             </div>
